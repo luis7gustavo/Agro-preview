@@ -12,6 +12,16 @@ Projeto de software para responder, de forma rastreável:
 O sistema é apoio à decisão. Não substitui análise agronômica de campo, análise de
 solo ou assistência técnica local.
 
+## Veja na prática: soja em Sorriso (MT)
+
+Com o snapshot restaurado e a aplicação aberta, busque **Sorriso (MT)** no painel. A análise reúne produtividade estimada, cenário econômico e risco, com as fontes e períodos de referência. O exemplo de [consulta à API](#api) usa o mesmo município.
+
+**Resultado documentado:** no teste temporal de 2023–2024, o erro absoluto médio (MAE) caiu de **653,72 para 482,84 kg/ha** com LightGBM, em comparação com a média móvel de cinco anos. Veja o [relatório de avaliação](reports/model-evaluation.md) para os resultados em municípios não vistos e as limitações dos intervalos.
+
+**Escopo:** o protótipo analisa apenas soja. Não compara culturas, e custo, preço, clima e janela de plantio podem ter períodos diferentes; a análise sinaliza esse desalinhamento.
+
+Para rodar: [instale e restaure o snapshot](#instalação), [inicie a API](#api) e [abra o painel Streamlit](#streamlit). O [guia Windows](docs/REINSTALL_WINDOWS.md) tem o passo a passo completo.
+
 ## Estado atual
 
 O primeiro caminho analítico de **soja** está implementado ponta a ponta. O
