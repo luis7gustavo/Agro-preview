@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agro-preview-copiloto"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["mcp>=1.12,<2", "httpx>=0.27,<1", "pydantic>=2.8,<3"]
+
+[project.optional-dependencies]
+llm = ["openai>=1.66,<3"]
+dev = ["pytest>=8,<10", "ruff>=0.9,<1"]
+
+[project.scripts]
+agro-copiloto = "agro_copilot.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["agro_copilot*"]

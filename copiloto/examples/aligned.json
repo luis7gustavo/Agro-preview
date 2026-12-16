@@ -1,0 +1,64 @@
+{
+  "status": "estimated",
+  "conclusion": "Há evidências compatíveis para estimar a margem por hectare.",
+  "analysis_id": "11111111-1111-4111-8111-111111111111",
+  "target_year": 2025,
+  "scope": "Sorriso/MT (5107925) · soja de sequeiro",
+  "demo": true,
+  "evidence": [
+    {
+      "kind": "yield",
+      "analysis_id": "11111111-1111-4111-8111-111111111111",
+      "value": 3800.0,
+      "unit": "kg/ha",
+      "source": "Demo sintética",
+      "periods": [
+        "2025"
+      ],
+      "nature": "predicted",
+      "coverage": null,
+      "scope": "Sorriso/MT (5107925) · soja de sequeiro",
+      "issue": null,
+      "demo": true
+    },
+    {
+      "kind": "cost",
+      "analysis_id": "11111111-1111-4111-8111-111111111111",
+      "value": 4000.0,
+      "unit": "BRL/ha",
+      "source": "Demo sintética",
+      "periods": [
+        "2025-03"
+      ],
+      "nature": "estimated",
+      "coverage": null,
+      "scope": "Sorriso/MT (5107925) · soja de sequeiro",
+      "issue": null,
+      "demo": true
+    },
+    {
+      "kind": "price",
+      "analysis_id": "11111111-1111-4111-8111-111111111111",
+      "value": 1.5,
+      "unit": "BRL/kg",
+      "source": "Demo sintética",
+      "periods": [
+        "2025-01/2025-12"
+      ],
+      "nature": "observed",
+      "coverage": "municipality",
+      "scope": "Sorriso/MT (5107925) · soja de sequeiro",
+      "issue": null,
+      "demo": true
+    }
+  ],
+  "issues": [],
+  "trace": [
+    "consultar_produtividade",
+    "consultar_custo",
+    "consultar_preco"
+  ],
+  "planner_fallback": false,
+  "revenue_brl_ha": 5700.0,
+  "margin_brl_ha": 1700.0
+}
